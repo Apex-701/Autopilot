@@ -7,6 +7,6 @@ Pre-req's for this script:
   - Graph application permissions for read/write all have been added to the application and admin has granted request.
   - Secret key has been created for app.
   - Copy and paste the tenant id, client id (app id), and key value you have stored somewhere into the script as noted near the top.
-If deploying a brand new PC, ideally it's best to pacakge it into a ppkg file via Windows Configuration designer, and put the ppkg on the root of a USB stick.
+If deploying a brand new PC, ideally it's best to pacakge it into a ppkg file via Windows Configuration designer, and put the ppkg on the root of a USB stick which has been formatted with FAT32.
 Plug the USB stick into the PC, power it on, connect it to internet, and the script will take over and after it has been added to autopilot it will do an OOBE reset and reboot.
 After the reset and reboot, OOBE should automatically see that the PC is tied to autopilot and begin Intune enrollment.  A windows login screen should be ready within a few minutes, ready for an Intune licensed user to log in.
