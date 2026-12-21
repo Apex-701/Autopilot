@@ -13,3 +13,5 @@ After the reset and reboot, OOBE should automatically see that the PC is tied to
 
 
 For simply adding a PC to autopilot without rebooting to OOBE, please use the UploadAutopilotHash-TEMPLATE.ps1 script which will not reboot the PC, it ONLY adds the device's hash to the tenant's autopilot devices.
+
+For adding a PC to autopilot WITH an option Group Tag, please use the AutopilotHashUpload-WITHGROUPTAG-TEMPLATE.ps1.  This will tag the device with a name or ID which can be handy if you also create a dynamic group that will look for that group tag and automatically apply configs/apps/policies/etc.
